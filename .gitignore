@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# Datasets are downloaded locally, never committed (only small samples are)
+data/*
+!data/README.md
+!data/samples/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
